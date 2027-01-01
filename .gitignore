@@ -1,0 +1,13 @@
+# never commit data or outputs
+data/
+docs/
+Registry Data/
+output/
+logs/
+*.dta
+*.csv
+*.xlsx
+*.xls
+*.log
+*.smcl
+.DS_Store
